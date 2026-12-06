@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  --brand-accent: #2563EB;
+  --brand-accent-soft: #EFF4FF;
+  --brand-accent-border: #DCE7FF;
+  --brand-navy: #1E3A8A;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, Roboto, "Helvetica Neue", "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    letter-spacing: -0.015em;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes sheetSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-sheet-up {
+  animation: sheetSlideUp 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
